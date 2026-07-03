@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_mapa"
+        android:title="Mapa de Check-in"
+        android:titleCondensed="Mapa"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_gestao"
+        android:title="Gestão de Check-in"
+        android:titleCondensed="Gestão"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_relatorio"
+        android:title="Lugares mais visitados"
+        android:titleCondensed="Relatório"
+        app:showAsAction="never" />
+</menu>

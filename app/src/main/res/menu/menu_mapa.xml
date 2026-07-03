@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_voltar"
+        android:title="Voltar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_gestao"
+        android:title="Gestão de Check-in"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_relatorio"
+        android:title="Lugares mais visitados"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_tipos_mapa"
+        android:title="Tipos de Mapa"
+        app:showAsAction="never">
+        <menu>
+            <item
+                android:id="@+id/menu_mapa_normal"
+                android:title="MAPA NORMAL" />
+            <item
+                android:id="@+id/menu_mapa_hibrido"
+                android:title="MAPA HÍBRIDO" />
+        </menu>
+    </item>
+</menu>
